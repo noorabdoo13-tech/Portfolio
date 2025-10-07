@@ -1,0 +1,83 @@
+ 
+ @media (max-width:600px) {
+    #hobbies .grid-container { grid-template-columns: 1fr;
+    }
+
+    nav { display: flex;
+        flex-wrap: wrap;
+         justify-content:center;
+    }
+}
+
+nav a { 
+    text-decoration:none;
+    color:#683f3f;
+    margin: 0 15px;
+    font-weight: bold;
+     transition: transform 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    color:#e8ec64;
+    transform: scale(1.1);
+}
+
+img { width: 90px;
+    border-radius: 20px;
+    display:block;
+    margin:4px;   
+}
+
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:medium;
+    font-style: oblique;
+    background-image: url("sea.jpg");
+}
+
+h1 { font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+    font-style: inherit;
+    color: antiquewhite;
+    
+
+}
+
+h2,h3,h4,h5,h6 { font-family: 'Times New Roman', Times, serif;
+    color:#683f3f;
+}
+ 
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:5px;
+    margin-top: 5px;
+}   
+
+.hobby {
+    background-color: rgb(171, 195, 240);
+    padding: 5px;
+    text-align:center;
+    border-radius:8px ;
+}
+
+.text-columns {
+    column-count: 2;
+    column-gap: 10px;
+}
+
+footer {background-color: #8babca;
+    padding-block: 0px 4px;
+}
+
+.contact-flex {
+    display: flex;
+    gap:5px;
+    flex-wrap: wrap;
+}
+
+
+ @media (max-width: 1000px) {
+    #hobbies .grid-container { grid-template-columns: 1fr 1fr;   
+    }
+  }
